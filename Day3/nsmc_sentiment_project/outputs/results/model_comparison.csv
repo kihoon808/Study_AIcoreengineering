@@ -1,5 +1,5 @@
 exp_name,stage,tokenizer,batch_size,arch,num_layers,hidden_dim,dropout,params,vocab_size,test_oov_rate,best_epoch,stopped_epoch,avg_epoch_sec,total_time_sec,peak_gpu_mb,best_val_loss,best_val_acc,best_val_f1,test_loss,test_acc,test_f1
-exp3_kiwi_lstm_bs32,1_tokenizer,kiwi_morph,32,LSTM,1,128,0.2,3072898,22973,0.0161,7,9,72.15,649.83,79.8,0.3389,0.8753,0.8753,0.3477,0.8714,0.8713
-exp6_kiwi_bilstm_drop02,3_architecture,kiwi_morph,32,BiLSTM,1,128,0.2,3205250,22973,0.0161,5,7,103.67,725.89,98.3,0.3292,0.8741,0.8741,0.3323,0.8706,0.8706
-exp7_kiwi_bilstm_drop04,3_architecture,kiwi_morph,32,BiLSTM,1,128,0.4,3205250,22973,0.0161,9,10,101.69,1017.22,98.3,0.3371,0.8771,0.8771,0.3415,0.8745,0.8745
-exp8_kiwi_bilstm_2layer_drop03,3_architecture,kiwi_morph,32,BiLSTM,2,128,0.3,3600514,22973,0.0161,7,9,167.17,1504.86,131.4,0.3074,0.8784,0.8784,0.3125,0.8738,0.8737
+exp3_kiwi_lstm_bs32,1_tokenizer,kiwi_morph,32,LSTM,1,128,0.2,3072898,22973,0.0161,7,9,72.15,649.5,79.8,0.3389,0.8753,0.8753,0.3477,0.8714,0.8713
+exp6_kiwi_bilstm_drop02,3_architecture,kiwi_morph,32,BiLSTM,1,128,0.2,3205250,22973,0.0161,5,7,103.67,725.7,98.3,0.3292,0.8741,0.8741,0.3323,0.8706,0.8706
+exp7_kiwi_bilstm_drop04,3_architecture,kiwi_morph,32,BiLSTM,1,128,0.4,3205250,22973,0.0161,9,10,101.69,1016.8,98.3,0.3371,0.8771,0.8771,0.3415,0.8745,0.8745
+exp8_kiwi_bilstm_2layer_drop03,3_architecture,kiwi_morph,32,BiLSTM,2,128,0.3,3600514,22973,0.0161,7,9,168.45,1516.25,131.8,0.3074,0.8784,0.8784,0.3138,0.8751,0.8751

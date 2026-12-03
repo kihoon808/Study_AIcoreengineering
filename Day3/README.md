@@ -58,7 +58,7 @@ Day3/
    - `BS=32`: Epoch당 `72.15s`, GPU `79.8 MB`, Test F1 **`0.8713`** (속도-성능 균형 최적)
    - `BS=64`: Epoch당 `51.99s`, GPU `85.6 MB`, Test F1 `0.8702`
 3. **BiLSTM 및 정규화 실험**:
-   - `exp8_kiwi_bilstm_2layer_drop03` (2층 BiLSTM, Dropout 0.3)이 **Validation Macro F1 `0.8784`**, Test Loss **`0.3125`**, Test Accuracy **`0.8738`**, Test Macro F1 **`0.8737`** 로 최적 검증 모델로 선정되었습니다.
+   - `exp8_kiwi_bilstm_2layer_drop03` (2층 BiLSTM, Dropout 0.3)이 **Validation Macro F1 `0.8784`**, Test Loss **`0.3138`**, Test Accuracy **`0.8751`**, Test Macro F1 **`0.8751`** 로 검증·평가 모두 1위를 기록하며 최적 모델로 선정되었습니다.
    - 1층 BiLSTM에 Dropout `0.4`를 적용한 `exp7_kiwi_bilstm_drop04` 역시 Test Accuracy **`0.8745`** 로 높은 일반화 성능을 확인했습니다.
 
 ---
