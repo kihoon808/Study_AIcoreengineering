@@ -1,0 +1,4 @@
+exp_name,stage,tokenizer,batch_size,arch,num_layers,hidden_dim,dropout,params,vocab_size,test_oov_rate,best_epoch,stopped_epoch,avg_epoch_sec,total_time_sec,peak_gpu_mb,best_val_loss,best_val_acc,best_val_f1,test_loss,test_acc,test_f1
+exp4_kiwi_lstm_bs16,2_batch_size,kiwi_morph,16,LSTM,1,128,0.2,3072898,22973,0.0161,7,9,115.51,1039.86,76.7,0.3332,0.8763,0.8763,0.3407,0.8704,0.8704
+exp3_kiwi_lstm_bs32,1_tokenizer,kiwi_morph,32,LSTM,1,128,0.2,3072898,22973,0.0161,7,9,72.15,649.83,79.8,0.3389,0.8753,0.8753,0.3477,0.8714,0.8713
+exp5_kiwi_lstm_bs64,2_batch_size,kiwi_morph,64,LSTM,1,128,0.2,3072898,22973,0.0161,5,7,51.99,364.15,85.6,0.3094,0.8743,0.8743,0.3172,0.8702,0.8702
