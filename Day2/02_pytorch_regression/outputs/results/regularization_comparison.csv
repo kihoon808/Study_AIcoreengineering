@@ -1,0 +1,6 @@
+﻿Experiment,Dropout,Weight_Decay,Best_Validation_MSE,Best_Epoch
+Weight_Decay,0.0,0.0001,0.007298,66
+Baseline,0.0,0.0,0.00732,54
+Dropout_01,0.1,0.0,0.007439,73
+Combined,0.1,0.0001,0.00749,33
+Dropout_02,0.2,0.0,0.007569,114

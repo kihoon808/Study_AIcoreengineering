@@ -1,0 +1,6 @@
+﻿Experiment,Optimizer,Learning_Rate,Best_Validation_MSE,Best_Epoch
+Adam_001,Adam,0.001,0.00732,54
+Adam_01,Adam,0.01,0.007352,79
+Adam_0001,Adam,0.0001,0.007374,221
+SGD_01,SGD,0.01,0.00757,168
+SGD_001,SGD,0.001,0.008938,500

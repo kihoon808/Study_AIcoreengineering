@@ -1,0 +1,13 @@
+﻿text,label
+정말 좋다 행복하다,positive
+최고로 만족스럽다,positive
+기분이 아주 좋다,positive
+정말 싫고 나쁘다,negative
+최악이다 불만이다,negative
+기분이 나쁘고 실망이다,negative
+그저 그렇다 보통이다,neutral
+평범하고 무난하다,neutral
+특별한 점은 없다,neutral
+아주 즐겁고 좋다,positive
+불편하고 별로다,negative
+그냥 평범하다,neutral

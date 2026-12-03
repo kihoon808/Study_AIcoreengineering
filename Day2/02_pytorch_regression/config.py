@@ -1,0 +1,23 @@
+from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parent
+DATA_DIR = PROJECT_DIR / "data"
+OUTPUT_DIR = PROJECT_DIR / "outputs"
+FIGURE_DIR = OUTPUT_DIR / "figures"
+MODEL_DIR = OUTPUT_DIR / "models"
+RESULT_DIR = OUTPUT_DIR / "results"
+
+RANDOM_STATE = 42
+N_SAMPLES = 1000
+
+BATCH_SIZE = 32
+LEARNING_RATE = 0.001
+EPOCHS = 500
+PATIENCE = 30
+
+INPUT_DIM = 1
+HIDDEN_DIMS = [64, 32]
+OUTPUT_DIM = 1
+
+TEST_SIZE = 0.2
+VALIDATION_SIZE = 0.2

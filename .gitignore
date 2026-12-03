@@ -4,20 +4,55 @@ venv/
 env/
 ENV/
 
+# Temporary freeze dump
+requirements_.venv.txt
+
 # Jupyter Notebooks
 *.ipynb
 .ipynb_checkpoints/
 
-# Data and Raw files
-data/
+# Data and Raw files (keep tiny Part 1 smoke-test samples tracked)
+**/data/
+!Day3/part1_lstm_baseline/data/
+Day3/part1_lstm_baseline/data/*
+!Day3/part1_lstm_baseline/data/raw/
+Day3/part1_lstm_baseline/data/raw/*
+!Day3/part1_lstm_baseline/data/raw/.gitkeep
 *.zip
 *.csv
+*.tsv
+!Day3/part1_lstm_baseline/data/raw/sample_*.csv
 
 # Model Artifacts and Outputs (>100MB binary files 포함)
-outputs/
-results/
+**/outputs/
+**/results/
+**/artifacts/
+logs/
 *.joblib
 *.pkl
+*.pth
+*.pt
+*.pt.meta
+
+# REPORT.md / DISCUSSION.md 이미지 렌더링을 위해 figures 및 results CSV는 Git 추적 허용
+!Day1/results/
+Day1/results/*
+!Day1/results/figures/
+!Day1/results/figures/*
+
+!Day2/**/outputs/
+Day2/**/outputs/*
+!Day2/**/outputs/figures/
+!Day2/**/outputs/figures/*
+!Day2/**/outputs/results/
+!Day2/**/outputs/results/*
+
+!Day3/**/outputs/
+Day3/**/outputs/*
+!Day3/**/outputs/figures/
+!Day3/**/outputs/figures/*
+!Day3/**/outputs/results/
+!Day3/**/outputs/results/*
 
 # Python Cache
 __pycache__/

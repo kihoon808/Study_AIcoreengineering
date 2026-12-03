@@ -1,0 +1,5 @@
+﻿Model,Hidden_Dims,Best_Validation_MSE,Best_Epoch
+Model_A,[32],0.007458,283
+Model_B,"[64, 32]",0.00732,54
+Model_C,"[128, 64]",0.00741,25
+Model_D,"[128, 64, 32]",0.007348,70

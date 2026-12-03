@@ -1,0 +1,1 @@
+torch>=2.2\npandas>=2.0\nscikit-learn>=1.3\nPyYAML>=6.0\n
